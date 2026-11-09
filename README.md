@@ -1,3 +1,5 @@
+> **Retired 2026-11-09.** Ground is no longer maintained or hosted. This repo is archived for reference only.
+
 # Ground — Daily Discipline Tracker
 
 **Stay grounded.** *Plant. Nourish. Grow.*
